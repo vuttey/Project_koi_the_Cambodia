@@ -1,0 +1,19 @@
+.option-btn {
+    min-width: 90px;
+    height: 35px;
+    background-color: #fff;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s;
+}
+
+.option-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Option button active state */
+.option-btn.active {
+    background-color: #495057; /* Darker gray */
+    color: white;
+    border-color: #495057;
+}
